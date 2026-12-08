@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevFRG | Criação de Sites Profissionais para Pequenas Empresas</title>
+  <meta name="description" content="Criamos sites rápidos, modernos e 100% adaptados para celular para pequenas empresas atraírem mais clientes pelo Google e WhatsApp." />
+
+  <!-- META TAGS OPEN GRAPH (PRÉVIA BONITA NO WHATSAPP E LINKEDIN) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DevFRG | Sites que Atraem Clientes" />
+  <meta property="og:description" content="Sites de 1 ou 2 páginas com entrega rápida, design profissional para celular e botão direto para o WhatsApp." />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630/1D4ED8/FFFFFF?text=DevFRG" />
+  <meta property="og:url" content="https://www.devfrg.com.br" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- BARRA DE PROGRESSO DE LEITURA -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- CABEÇALHO -->
+  <header id="header">
+    <div class="container nav-content">
+      <a href="index.html" class="logo" id="brand-logo">Dev<span>FRG</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">Trabalho</a>
+        <a href="#processo">Como Funciona</a>
+        <a href="#modelos">Modelos</a>
+        <a href="#planos">Preços</a>
+        <a href="#simulador">Simulador</a>
+        <a href="equipe.html">Nossa Equipe</a>
+        <a href="#" class="btn btn-whatsapp mobile-only-btn" data-msg="Olá! Vim pelo site da DevFRG e gostaria de pedir um orçamento.">
+          Falar no WhatsApp
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-whatsapp desktop-only-btn" data-msg="Olá! Vim pelo site da DevFRG e gostaria de pedir um orçamento.">
+          Falar no WhatsApp
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- TOPO (HERO) -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="container hero-container">
+      <span class="badge fade-in">🚀 Sites rápidos e focados em atrair clientes</span>
+      <h1 class="fade-in">
+        Transforme visitantes do Google em <span class="text-gradient">clientes no seu WhatsApp.</span>
+      </h1>
+      <p class="fade-in">
+        Criamos sites modernos, leves e 100% adaptados para celular. A estrutura ideal para pequenas empresas passarem credibilidade e fecharem mais orçamentos todos os dias.
+      </p>
+      <div class="hero-buttons fade-in">
+        <a href="#simulador" class="btn btn-primary btn-lg">Simular Meu Orçamento</a>
+        <a href="#" id="heroInstaBtn" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
+          📸 Conhecer nosso Instagram
+        </a>
+      </div>
+
+      <div class="hero-trust fade-in">
+        <div>⚡ Entrega em 7 a 10 dias</div>
+        <div>📱 100% Adaptado para Celular</div>
+        <div>🔒 Cadeado de Segurança (SSL)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE NOSSO TRABALHO -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Por que ter um site?</span>
+        <h2>Focado no que traz retorno para o seu negócio</h2>
+        <p>Sem enrolação técnica. Entregamos uma estrutura profissional para sua empresa ser encontrada e gerar contatos reais.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="feature-card reveal">
+          <div class="icon-box">01</div>
+          <h3>Design Focado em Vendas</h3>
+          <p>Organizamos seus serviços de forma clara, com botões estratégicos que levam o visitante direto para uma conversa no seu WhatsApp.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="icon-box">02</div>
+          <h3>Velocidade no Celular</h3>
+          <p>Mais de 80% das pesquisas locais acontecem pelo celular. Seu site carrega rápido e funciona perfeitamente em qualquer tamanho de tela.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="icon-box">03</div>
+          <h3>Presença no Google</h3>
+          <p>Estruturamos seu site para aparecer nas buscas da sua região e integramos com o seu Perfil da Empresa no Google Maps.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PASSO A PASSO (COMO FUNCIONA) -->
+  <section id="processo" class="section bg-subtle">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Simples e Rápido</span>
+        <h2>Seu site no ar em 4 passos</h2>
+        <p>Você não precisa entender de programação nem perder horas escrevendo textos. Nós cuidamos de tudo.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <span class="step-number">1</span>
+          <h3>Alinhamento Rápido</h3>
+          <p>Conversamos pelo WhatsApp para entender seu ramo, seus serviços e o objetivo do site.</p>
+        </div>
+
+        <div class="step-card reveal">
+          <span class="step-number">2</span>
+          <h3>Envio de Materiais</h3>
+          <p>Você nos envia seu logotipo (se tiver), algumas fotos e informações básicas. Nós organizamos os textos.</p>
+        </div>
+
+        <div class="step-card reveal">
+          <span class="step-number">3</span>
+          <h3>Criação e Ajustes</h3>
+          <p>Desenvolvemos o site e enviamos um link de teste para você aprovar ou pedir ajustes no visual.</p>
+        </div>
+
+        <div class="step-card reveal">
+          <span class="step-number">4</span>
+          <h3>Publicação Oficial</h3>
+          <p>Colocamos o site no ar no seu domínio, ativamos a segurança e conectamos ao seu WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXEMPLOS DE NICHOS (PORTFÓLIO) -->
+  <section id="modelos" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Portfólio & Exemplos</span>
+        <h2>Modelos pensados para o seu ramo</h2>
+        <p>Confira exemplos de estruturas que desenvolvemos para negócios locais atraírem mais clientes.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- PROJETO 1 -->
+        <div class="portfolio-card reveal">
+          <div class="browser-bar">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="portfolio-preview preview-blue">
+            <small>Saúde & Estética</small>
+            <h4>Clínicas e Consultórios</h4>
+            <p>Especialidades, convênios, fotos do consultório e agendamento direto.</p>
+          </div>
+          <div class="portfolio-footer">
+            <span>Site de 2 Páginas</span>
+            <a href="#" target="_blank" data-msg="Olá! Vi o modelo de Clínicas no site da DevFRG e gostaria de um orçamento parecido.">Pedir igual →</a>
+          </div>
+        </div>
+
+        <!-- PROJETO 2 -->
+        <div class="portfolio-card reveal">
+          <div class="browser-bar">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="portfolio-preview preview-emerald">
+            <small>Serviços & Automotivo</small>
+            <h4>Oficinas e Prestadores</h4>
+            <p>Lista de serviços, avaliações de clientes, mapa e orçamento rápido.</p>
+          </div>
+          <div class="portfolio-footer">
+            <span>Site de 1 Página</span>
+            <a href="#" target="_blank" data-msg="Olá! Vi o modelo de Serviços/Oficinas no site da DevFRG e gostaria de um orçamento parecido.">Pedir igual →</a>
+          </div>
+        </div>
+
+        <!-- PROJETO 3 -->
+        <div class="portfolio-card reveal">
+          <div class="browser-bar">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="portfolio-preview preview-dark">
+            <small>Corporativo & Sob Medida</small>
+            <h4>Escritórios e Planejados</h4>
+            <p>Apresentação institucional, galeria de projetos entregues e contato.</p>
+          </div>
+          <div class="portfolio-footer">
+            <span>Site de 2 Páginas</span>
+            <a href="#" target="_blank" data-msg="Olá! Vi o modelo Corporativo no site da DevFRG e gostaria de um orçamento parecido.">Pedir igual →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRECIFICAÇÃO: 1 PÁGINA E 2 PÁGINAS -->
+  <section id="planos" class="section bg-subtle">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Investimento Transparente</span>
+        <h2>Escolha o formato ideal para começar</h2>
+        <p>Pagamento facilitado: <strong>50% de entrada</strong> para iniciar e <strong>50% somente na entrega</strong> do site pronto.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- SITE DE 1 PÁGINA -->
+        <div class="price-card reveal">
+          <div>
+            <h3>Site de 1 Página</h3>
+            <p class="price-desc">Ideal para apresentar seus serviços, localização e gerar contatos rápidos no WhatsApp.</p>
+            <div class="price-value" id="price-1page">R$ 950</div>
+            <p class="price-note">Pagamento único • Entrega em até 7 dias úteis</p>
+
+            <ul class="check-list">
+              <li>Página única completa com navegação fluida</li>
+              <li>Design moderno 100% adaptado para celular</li>
+              <li>Botões estratégicos direto para o WhatsApp</li>
+              <li>Seção de serviços, sobre a empresa e localização</li>
+              <li>Configuração básica para buscas no Google</li>
+            </ul>
+          </div>
+          <a href="#" class="btn btn-outline" data-msg="Olá! Tenho interesse no pacote de Site de 1 Página da DevFRG.">
+            Escolher Site de 1 Página
+          </a>
+        </div>
+
+        <!-- SITE DE 2 PÁGINAS -->
+        <div class="price-card featured reveal">
+          <span class="popular-tag">Mais Escolhido</span>
+          <div>
+            <h3>Site de 2 Páginas</h3>
+            <p class="price-desc">Perfeito para detalhar melhor seus serviços, mostrar fotos e passar ainda mais autoridade.</p>
+            <div class="price-value" id="price-2pages">R$ 1.350</div>
+            <p class="price-note">Pagamento único • Entrega em até 10 dias úteis</p>
+
+            <ul class="check-list">
+              <li><strong>Página Inicial</strong> completa focada em conversão</li>
+              <li><strong>Segunda Página</strong> (Galeria, Catálogo ou Sobre/Contato)</li>
+              <li>Formulário de orçamento + botão de WhatsApp</li>
+              <li>Integração com Instagram e Google Maps</li>
+              <li>Otimização de velocidade e certificado SSL</li>
+            </ul>
+          </div>
+          <a href="#" class="btn btn-whatsapp" data-msg="Olá! Tenho interesse no pacote de Site de 2 Páginas da DevFRG.">
+            Escolher Site de 2 Páginas
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIMULADOR INTERATIVO DE ORÇAMENTO -->
+  <section id="simulador" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Calcule Agora</span>
+        <h2>Simulador Rápido de Orçamento</h2>
+        <p>Monte a combinação ideal para sua empresa e envie o resumo pronto para nossa equipe no WhatsApp.</p>
+      </div>
+
+      <div class="calculator-box reveal">
+        <div class="calc-options">
+          <h4>1. Escolha o modelo do site:</h4>
+          <div class="radio-group">
+            <label class="radio-card">
+              <input type="radio" name="tipoSite" value="1page" checked />
+              <div class="radio-content">
+                <strong>Site de 1 Página</strong>
+                <span>Ideal para presença rápida</span>
+              </div>
+              <span class="radio-price" id="calc-price-1p">R$ 950</span>
+            </label>
+
+            <label class="radio-card">
+              <input type="radio" name="tipoSite" value="2pages" />
+              <div class="radio-content">
+                <strong>Site de 2 Páginas</strong>
+                <span>Mais completo com galeria/detalhes</span>
+              </div>
+              <span class="radio-price" id="calc-price-2p">R$ 1.350</span>
+            </label>
+          </div>
+
+          <h4 style="margin-top: 24px;">2. Adicionais opcionais:</h4>
+          <div class="checkbox-group">
+            <label class="check-card">
+              <input type="checkbox" id="optManutencao" />
+              <div class="check-content">
+                <strong>Plano de Manutenção Mensal</strong>
+                <span>Hospedagem, segurança SSL, backups e até 2 alterações/mês</span>
+              </div>
+              <span class="radio-price" id="calc-price-maint">+ R$ 120/mês</span>
+            </label>
+
+            <label class="check-card">
+              <input type="checkbox" id="optDominio" />
+              <div class="check-content">
+                <strong>Registro e Configuração de Domínio (.com.br)</strong>
+                <span>Cuidamos de todo o cadastro no seu CPF/CNPJ e apontamento técnico</span>
+              </div>
+              <span class="radio-price" id="calc-price-domain">+ R$ 65</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="calc-summary">
+          <h3>Resumo do seu Projeto</h3>
+          <ul id="summaryList" class="summary-list"></ul>
+
+          <div class="summary-totals">
+            <div class="total-row">
+              <span>Criação do Site (pagamento único):</span>
+              <strong id="totalUnico">R$ 950</strong>
+            </div>
+            <div class="total-row sub-total">
+              <span>Entrada (50% para iniciar):</span>
+              <span id="totalEntrada">R$ 475</span>
+            </div>
+            <div class="total-row" id="rowMensal" style="display: none;">
+              <span>Manutenção Mensal:</span>
+              <strong id="totalMensal">R$ 120/mês</strong>
+            </div>
+          </div>
+
+          <a href="#" id="btnEnviarSimulacao" class="btn btn-whatsapp btn-lg" style="width: 100%;">
+            Enviar Orçamento no WhatsApp
+          </a>
+          <small class="calc-disclaimer">Sem compromisso. Respondemos em poucos minutos.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANO DE MANUTENÇÃO -->
+  <section id="manutencao" class="section">
+    <div class="container">
+      <div class="maintenance-box reveal">
+        <div>
+          <span class="badge badge-green">Acompanhamento Contínuo (Opcional)</span>
+          <h2>Plano de Manutenção e Suporte Mensal</h2>
+          <p>
+            Não quer se preocupar com parte técnica, hospedagem ou troca de informações no futuro? Nossa equipe cuida de tudo para o seu site ficar sempre no ar e atualizado.
+          </p>
+          <ul class="maint-items">
+            <li>Hospedagem rápida inclusa</li>
+            <li>Certificado de segurança (SSL) ativo</li>
+            <li>Backups semanais automáticos</li>
+            <li>Até 2 alterações de textos ou fotos por mês</li>
+            <li>Monitoramento de estabilidade 24h</li>
+            <li>Suporte direto via WhatsApp</li>
+          </ul>
+        </div>
+
+        <div class="maint-cta-card">
+          <p>Assinatura sem fidelidade</p>
+          <div class="maint-price" id="price-maint">R$ 120<span>/mês</span></div>
+          <small>Cancele quando quiser sem multa</small>
+          <a href="#" class="btn btn-primary" data-msg="Olá! Gostaria de saber mais sobre o Plano de Manutenção Mensal da DevFRG.">
+            Contratar com Manutenção
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUEM SOMOS (PRÉVIA COM LINK PARA A PÁGINA DA EQUIPE) -->
+  <section id="equipe" class="section bg-subtle">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Transparência e Confiança</span>
+        <h2>Quem está por trás dos projetos</h2>
+        <p>Somos a equipe da <strong>DevFRG</strong>, focada em ajudar pequenas empresas a crescerem na internet com atendimento próximo e direto.</p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card reveal">
+          <div class="avatar">F</div>
+          <h3>[Nome do Sócio F]</h3>
+          <span class="role">Front-end & UI Design</span>
+          <p>Visual moderno, design adaptado para celular e foco em conversão.</p>
+          <a href="equipe.html" class="linkedin-link">Ver detalhes da equipe →</a>
+        </div>
+
+        <div class="team-card reveal">
+          <div class="avatar">R</div>
+          <h3>[Nome do Sócio R]</h3>
+          <span class="role">Desenvolvimento & Performance</span>
+          <p>Programação rápida, SEO técnico, domínios e segurança SSL.</p>
+          <a href="equipe.html" class="linkedin-link">Ver detalhes da equipe →</a>
+        </div>
+
+        <div class="team-card reveal">
+          <div class="avatar">G</div>
+          <h3>[Nome do Sócio G]</h3>
+          <span class="role">Projetos & Atendimento</span>
+          <p>Alinhamento com clientes, conteúdo e suporte mensal contínuo.</p>
+          <a href="equipe.html" class="linkedin-link">Ver detalhes da equipe →</a>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 34px;" class="reveal">
+        <a href="equipe.html" class="btn btn-outline">Conhecer toda a equipe DevFRG →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERGUNTAS FREQUENTES (FAQ) -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Tire suas dúvidas</span>
+        <h2>Perguntas Frequentes</h2>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>O site será realmente meu?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! O domínio (www.suaempresa.com.br) é registrado diretamente no seu CPF ou CNPJ, e após a entrega final o código do site pertence 100% à sua empresa.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Sou obrigado a contratar o plano de manutenção mensal?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Não. O plano de manutenção é totalmente opcional. Se preferir cuidar da hospedagem por conta própria após a entrega, nós entregamos tudo configurado sem custo mensal.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>O que preciso enviar para vocês começarem?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Apenas o logotipo da empresa (se tiver), algumas fotos do seu espaço ou serviços e uma lista básica do que você oferece. Nós ajudamos a organizar e melhorar os textos.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Posso pedir alterações depois que o layout ficar pronto?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Com certeza. Antes de colocar o site no ar, enviamos um link de teste para você revisar e solicitar até 2 rodadas completas de ajustes de cores, textos ou imagens.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <div class="container footer-content">
+      <div>
+        <strong id="footer-brand">DevFRG</strong>
+        <p>Desenvolvimento de Sites Profissionais para Pequenas Empresas.</p>
+      </div>
+      <div class="footer-right">
+        <p>
+          <a href="equipe.html" style="color: var(--text-dark); font-weight: 600; text-decoration: none;">Nossa Equipe</a>
+          &nbsp;•&nbsp;
+          <a href="#" id="footerInstaLink" target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: 600; text-decoration: none;">Instagram (@devfrg)</a>
+          &nbsp;•&nbsp;
+          <span id="footer-email">contato@devfrg.com.br</span>
+        </p>
+        <p class="copyright">© <span id="currentYear"></span> DevFRG. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="#" class="floating-wpp" title="Falar no WhatsApp" data-msg="Olá! Vim pelo site da DevFRG e gostaria de fazer um orçamento.">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nossa Equipe | DevFRG — Criação de Sites Profissionais</title>
+  <meta name="description" content="Conheça os desenvolvedores por trás da DevFRG. Atendimento próximo, código limpo e foco em resultados para pequenas empresas." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .team-page-hero {
+      padding: 76px 0 60px;
+      text-align: center;
+      background: radial-gradient(circle at top, #EFF6FF 0%, var(--bg-main) 70%);
+    }
+
+    .team-page-hero h1 {
+      font-size: clamp(2rem, 4.2vw, 3rem);
+      font-weight: 800;
+      max-width: 780px;
+      margin: 0 auto 18px;
+      line-height: 1.18;
+    }
+
+    .team-page-hero p {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .members-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    .member-detail-card {
+      background: var(--bg-white);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 34px 28px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .member-detail-card:hover {
+      transform: translateY(-5px);
+      border-color: #BFDBFE;
+    }
+
+    .member-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .member-avatar {
+      width: 66px;
+      height: 66px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 1.35rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .member-header h3 {
+      font-size: 1.22rem;
+      margin-bottom: 2px;
+    }
+
+    .member-header span {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .member-bio {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .skills-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .skills-tags span {
+      background: var(--bg-subtle);
+      color: var(--text-dark);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .member-links {
+      display: flex;
+      gap: 14px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .member-links a {
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--primary);
+    }
+
+    .member-links a:hover {
+      text-decoration: underline;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .cta-banner {
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+      color: #FFFFFF;
+      border-radius: 20px;
+      padding: 46px 32px;
+      text-align: center;
+    }
+
+    .cta-banner h2 {
+      font-size: 1.9rem;
+      margin-bottom: 12px;
+    }
+
+    .cta-banner p {
+      color: #CBD5E1;
+      max-width: 580px;
+      margin: 0 auto 26px;
+    }
+
+    .cta-banner-actions {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- CABEÇALHO -->
+  <header id="header">
+    <div class="container nav-content">
+      <a href="index.html" class="logo" id="brand-logo">Dev<span>FRG</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Início</a>
+        <a href="index.html#modelos">Modelos</a>
+        <a href="index.html#planos">Preços</a>
+        <a href="index.html#simulador">Simulador</a>
+        <a href="equipe.html" style="color: var(--primary); font-weight: 700;">Nossa Equipe</a>
+        <a href="#" class="btn btn-whatsapp mobile-only-btn" data-msg="Olá! Conheci a equipe da DevFRG pelo site e gostaria de pedir um orçamento.">
+          Falar no WhatsApp
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-whatsapp desktop-only-btn" data-msg="Olá! Conheci a equipe da DevFRG pelo site e gostaria de pedir um orçamento.">
+          Falar no WhatsApp
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- TOPO DA PÁGINA DA EQUIPE -->
+  <section class="team-page-hero">
+    <div class="container">
+      <span class="badge">👥 Quem faz acontecer</span>
+      <h1>Conheça os desenvolvedores por trás da <span class="text-gradient">DevFRG</span></h1>
+      <p>
+        Unimos programação moderna, design limpo e atendimento direto sem intermediários para ajudar pequenas empresas a conquistarem espaço profissional na internet.
+      </p>
+    </div>
+  </section>
+
+  <!-- MEMBROS DA EQUIPE -->
+  <section class="section">
+    <div class="container">
+      <div class="members-grid">
+
+        <!-- MEMBRO 1 (F) -->
+        <div class="member-detail-card reveal">
+          <div>
+            <div class="member-header">
+              <div class="member-avatar">F</div>
+              <div>
+                <h3>[Nome Completo — F]</h3>
+                <span>Co-fundador • Front-end & UI Design</span>
+              </div>
+            </div>
+            <p class="member-bio">
+              Responsável pela criação visual dos sites, experiência do usuário no celular e estruturação das páginas para transformar visitantes em contatos no WhatsApp.
+            </p>
+            <div class="skills-tags">
+              <span>HTML5 & CSS3</span>
+              <span>Design Responsivo</span>
+              <span>Landing Pages</span>
+            </div>
+          </div>
+          <div class="member-links">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+
+        <!-- MEMBRO 2 (R) -->
+        <div class="member-detail-card reveal">
+          <div>
+            <div class="member-header">
+              <div class="member-avatar">R</div>
+              <div>
+                <h3>[Nome Completo — R]</h3>
+                <span>Co-fundador • Desenvolvimento & Performance</span>
+              </div>
+            </div>
+            <p class="member-bio">
+              Focado em programação JavaScript, velocidade de carregamento, configuração de domínios, hospedagem segura (SSL) e otimização técnica para o Google.
+            </p>
+            <div class="skills-tags">
+              <span>JavaScript</span>
+              <span>SEO Técnico</span>
+              <span>Infraestrutura & SSL</span>
+            </div>
+          </div>
+          <div class="member-links">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+
+        <!-- MEMBRO 3 (G) -->
+        <div class="member-detail-card reveal">
+          <div>
+            <div class="member-header">
+              <div class="member-avatar">G</div>
+              <div>
+                <h3>[Nome Completo — G]</h3>
+                <span>Co-fundador • Projetos & Atendimento ao Cliente</span>
+              </div>
+            </div>
+            <p class="member-bio">
+              Cuida do alinhamento com cada cliente, organização de conteúdo, suporte mensal e acompanhamento das entregas para garantir prazos rápidos.
+            </p>
+            <div class="skills-tags">
+              <span>Gestão de Projetos</span>
+              <span>Copywriting</span>
+              <span>Suporte & Manutenção</span>
+            </div>
+          </div>
+          <div class="member-links">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO TRABALHAMOS (NOSSOS PILARES) -->
+  <section class="section bg-subtle">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Nossos Compromissos</span>
+        <h2>Por que contratar a DevFRG?</h2>
+        <p>Você fala diretamente com quem programa o seu site, sem burocracia de grandes agências.</p>
+      </div>
+
+      <div class="values-grid">
+        <div class="feature-card reveal">
+          <div class="icon-box">⚡</div>
+          <h3>Agilidade Real</h3>
+          <p>Trabalhamos em equipe dividida por etapas, o que nos permite entregar sites prontos em 7 a 10 dias úteis.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="icon-box">🤝</div>
+          <h3>Transparência Total</h3>
+          <p>Você sabe exatamente quanto vai pagar antes de começar, sem taxas escondidas e com domínio registrado no seu nome.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="icon-box">📱</div>
+          <h3>Foco no Pequeno Negócio</h3>
+          <p>Não empurramos sistemas complexos que você não precisa. Entregamos o essencial bem feito para gerar clientes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAMADA PARA AÇÃO -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <h2>Pronto para tirar o site da sua empresa do papel?</h2>
+        <p>Volte para a página inicial para simular o valor do seu projeto ou chame nossa equipe agora mesmo no WhatsApp.</p>
+        <div class="cta-banner-actions">
+          <a href="index.html#simulador" class="btn btn-primary btn-lg">Simular Orçamento</a>
+          <a href="#" class="btn btn-whatsapp btn-lg" data-msg="Olá! Conheci a equipe da DevFRG no site e quero conversar sobre um projeto.">
+            Falar com a Equipe
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <div class="container footer-content">
+      <div>
+        <strong id="footer-brand">DevFRG</strong>
+        <p>Desenvolvimento de Sites Profissionais para Pequenas Empresas.</p>
+      </div>
+      <div class="footer-right">
+        <p>
+          <a href="index.html" style="color: var(--text-dark); font-weight: 600; text-decoration: none;">Início</a>
+          &nbsp;•&nbsp;
+          <a href="#" id="footerInstaLink" target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: 600; text-decoration: none;">Instagram (@devfrg)</a>
+          &nbsp;•&nbsp;
+          <span id="footer-email">contato@devfrg.com.br</span>
+        </p>
+        <p class="copyright">© <span id="currentYear"></span> DevFRG. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="#" class="floating-wpp" title="Falar no WhatsApp" data-msg="Olá! Vim pelo site da DevFRG e gostaria de fazer um orçamento.">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
