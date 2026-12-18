@@ -474,7 +474,6 @@ header.scrolled {
   color: #FFFFFF;
 }
 
-/* Cada card com um tom harmônico da paleta (Bordô, Rosa e Roxo) */
 .preview-blue {
   background: linear-gradient(135deg, #581234, #9D174D); /* Bordô */
 }
@@ -527,6 +526,81 @@ header.scrolled {
 
 .portfolio-footer a:hover {
   text-decoration: underline;
+}
+
+.portfolio-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.portfolio-actions .demo-link {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.portfolio-actions .demo-link:hover {
+  color: var(--purple);
+}
+
+/* DEPOIMENTOS (PROVA SOCIAL) */
+.testimonial-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.stars {
+  color: var(--pink);
+  font-size: 1.05rem;
+  letter-spacing: 2px;
+}
+
+.testimonial-text {
+  color: var(--text-dark);
+  font-size: 0.96rem;
+  line-height: 1.65;
+  font-style: italic;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.author-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--purple));
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.testimonial-author strong {
+  display: block;
+  font-size: 0.92rem;
+  color: var(--text-dark);
+}
+
+.testimonial-author span {
+  font-size: 0.82rem;
+  color: var(--text-muted);
 }
 
 /* PLANOS E PRECIFICAÇÃO */
@@ -619,6 +693,41 @@ header.scrolled {
 
 .price-card .btn {
   width: 100%;
+}
+
+/* MINI GARANTIA (SEM LETRAS MIÚDAS) */
+.guarantee-box {
+  max-width: 720px;
+  margin: 28px auto 0;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  box-shadow: var(--shadow);
+}
+
+.guarantee-box strong {
+  color: var(--primary);
+}
+
+.guarantee-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #FCE7F3;
+  color: var(--primary);
+  font-weight: 800;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
 /* SIMULADOR INTERATIVO DE ORÇAMENTO */
@@ -880,6 +989,16 @@ header.scrolled {
   margin: 0 auto 16px;
 }
 
+.avatar-img {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 16px;
+  display: block;
+  border: 3px solid var(--border);
+}
+
 .team-card h3 {
   font-size: 1.18rem;
   margin-bottom: 4px;
@@ -993,11 +1112,19 @@ footer {
   text-align: right;
 }
 
-/* BOTÃO FLUTUANTE WHATSAPP */
-.floating-wpp {
+/* BOTÃO FLUTUANTE WHATSAPP + BALÃOZINHO */
+.floating-wpp-wrap {
   position: fixed;
   bottom: 24px;
   right: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 999;
+}
+
+.floating-wpp {
+  position: relative;
   background: linear-gradient(135deg, var(--accent), var(--purple));
   color: #FFFFFF;
   width: 58px;
@@ -1008,13 +1135,24 @@ footer {
   justify-content: center;
   text-decoration: none;
   box-shadow: 0 10px 25px rgba(190, 24, 93, 0.45);
-  z-index: 999;
   animation: pulseWpp 2.2s infinite;
   transition: transform 0.2s ease;
 }
 
 .floating-wpp:hover {
   transform: scale(1.08);
+}
+
+.wpp-tooltip {
+  background: var(--bg-white);
+  color: var(--text-dark);
+  border: 1px solid var(--border);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: var(--shadow);
+  white-space: nowrap;
 }
 
 @keyframes pulseWpp {
@@ -1080,5 +1218,12 @@ footer {
 
   .footer-right {
     text-align: left;
+  }
+}
+
+@media (max-width: 520px) {
+  .wpp-tooltip {
+    font-size: 0.78rem;
+    padding: 6px 12px;
   }
 }
